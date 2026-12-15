@@ -30,7 +30,7 @@ export const Hook: React.FC<{ words: string[] }> = ({ words }) => {
           width: 900,
           height: 900,
           borderRadius: "50%",
-          border: `6px solid ${C.pink}`,
+          border: `6px solid ${C.cyan}`,
           opacity: 1 - ring,
           transform: `scale(${0.3 + ring * 1.2})`,
         }}
@@ -42,7 +42,7 @@ export const Hook: React.FC<{ words: string[] }> = ({ words }) => {
         <Pop at={hits[1]} style={{ fontSize: 170, fontWeight: 900, color: C.text }}>
           {words[1]}
         </Pop>
-        <Pop at={hits[2]} rise={160} style={{ fontSize: 270, fontWeight: 900, filter: `drop-shadow(0 0 40px ${C.pink}88)` }}>
+        <Pop at={hits[2]} rise={160} style={{ fontSize: 270, fontWeight: 900, filter: `drop-shadow(0 0 40px ${C.cyan}88)` }}>
           <span style={gradientText()}>{words[2]}</span>
         </Pop>
       </div>

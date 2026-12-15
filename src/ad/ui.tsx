@@ -97,7 +97,7 @@ export const Logo: React.FC<{ brand: string; src: string | null; height: number 
       }}
     >
       {brand}
-      <span style={{ width: height * 0.2, height: height * 0.2, borderRadius: "50%", background: C.pink, marginLeft: height * 0.06 }} />
+      <span style={{ width: height * 0.2, height: height * 0.2, borderRadius: "50%", background: C.cyan, marginLeft: height * 0.06 }} />
     </div>
   );
 };

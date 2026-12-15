@@ -21,9 +21,10 @@ export const adCopy = {
     { title: "الأنيميشن", caption: "حركة تشد العين" },
   ],
   brand: "yeqai",
-  // Put the real logo in public/brand/ and set its path here, e.g. "brand/yeqai-logo.png".
-  // While it is null, a "yeqai" wordmark stands in for it.
-  logo: null as string | null,
+  // Still logo (transparent PNG) for the corner mark, and the 3D reveal clip for the end card.
+  // Set logo to null to fall back to a plain "yeqai" wordmark.
+  logo: "brand/yeqai-logo.png" as string | null,
+  logoReveal: "brand/yeqai-emblem-reveal.mp4",
   ctaQuestion: "عندك فكرة؟",
   ctaLine: "يلا نحرّكها",
   ctaButton: "ابعتلنا دلوقتي",

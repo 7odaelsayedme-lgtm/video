@@ -7,7 +7,7 @@ const particles = Array.from({ length: 22 }).map((_, i) => ({
   angle: (i / 22) * Math.PI * 2 + (i % 3) * 0.2,
   dist: 420 + (i % 5) * 110,
   size: 10 + (i % 4) * 6,
-  color: [C.violet, C.pink, C.amber, C.cyan][i % 4],
+  color: [C.blue, C.cyan, C.orange, C.steel][i % 4],
 }));
 
 // The colour comes back: gradient burst, flash, then the big title.
@@ -39,7 +39,7 @@ export const Reveal: React.FC<{ top: string; title: string[]; badge: string }> =
             width: 820 + i * 240,
             height: 820 + i * 240,
             borderRadius: "50%",
-            border: `${i ? 3 : 5}px dashed ${i ? C.cyan : C.amber}`,
+            border: `${i ? 3 : 5}px dashed ${i ? C.steel : C.orange}`,
             opacity: 0.55,
             transform: `scale(${ringIn}) rotate(${(i ? -1 : 1) * f * 1.4}deg)`,
           }}
@@ -67,7 +67,7 @@ export const Reveal: React.FC<{ top: string; title: string[]; badge: string }> =
           {top}
         </Pop>
         {title.map((w, i) => (
-          <Pop key={w} at={16 + i * 8} rise={140} style={{ fontSize: 270, fontWeight: 900, filter: `drop-shadow(0 0 50px ${C.violet}aa)` }}>
+          <Pop key={w} at={16 + i * 8} rise={140} style={{ fontSize: 270, fontWeight: 900, filter: `drop-shadow(0 0 50px ${C.blue}aa)` }}>
             <span style={gradientText(100)}>{w}</span>
           </Pop>
         ))}
@@ -81,7 +81,7 @@ export const Reveal: React.FC<{ top: string; title: string[]; badge: string }> =
               padding: "14px 56px 22px",
               borderRadius: 999,
               transform: `rotate(-3deg)`,
-              boxShadow: `0 20px 60px ${C.pink}66`,
+              boxShadow: `0 20px 60px ${C.cyan}66`,
             }}
           >
             {badge}

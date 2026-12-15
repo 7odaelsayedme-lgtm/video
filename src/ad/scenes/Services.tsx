@@ -44,7 +44,7 @@ export const Services: React.FC<{ title: string; items: AdCopy["services"] }> = 
                   display: "flex",
                   justifyContent: "center",
                   alignItems: "center",
-                  boxShadow: `0 40px 120px ${[C.violet, C.pink, C.amber, C.cyan][i % 4]}77`,
+                  boxShadow: `0 40px 120px ${[C.blue, C.cyan, C.orange, C.steel][i % 4]}77`,
                   transform: `rotateY(${(1 - p) * 70}deg) rotateZ(${(1 - p) * -12}deg)`,
                 }}
               >

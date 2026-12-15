@@ -3,10 +3,10 @@ import { CUTS } from "./anim";
 import { C } from "./theme";
 
 const orbs = [
-  { color: C.violet, x: 20, y: 22, size: 900, sx: 0.7, sy: 0.5 },
-  { color: C.pink, x: 85, y: 58, size: 800, sx: -0.6, sy: 0.8 },
-  { color: C.amber, x: 30, y: 88, size: 650, sx: 0.9, sy: -0.4 },
-  { color: C.cyan, x: 75, y: 10, size: 520, sx: -0.5, sy: -0.7 },
+  { color: C.blue, x: 20, y: 22, size: 900, sx: 0.7, sy: 0.5 },
+  { color: C.cyan, x: 85, y: 58, size: 800, sx: -0.6, sy: 0.8 },
+  { color: C.orange, x: 30, y: 88, size: 650, sx: 0.9, sy: -0.4 },
+  { color: C.steel, x: 75, y: 10, size: 520, sx: -0.5, sy: -0.7 },
 ];
 
 // Living background for the whole ad. It drains of colour during the

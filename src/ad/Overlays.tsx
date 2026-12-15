@@ -4,7 +4,7 @@ import { C } from "./theme";
 import { Logo } from "./ui";
 
 const WIPES = [CUTS.problem, CUTS.reveal, CUTS.services, CUTS.process, CUTS.cta];
-const wipeColors = [C.violet, C.pink, C.amber];
+const wipeColors = [C.blue, C.cyan, C.orange];
 
 // Three slanted colour bars that sweep across and hide each cut.
 export const CutWipes: React.FC = () => {
@@ -81,8 +81,8 @@ export const Watermark: React.FC<{ brand: string; logo: string | null }> = ({ br
   const o = Math.min(tween(frame, [CUTS.reveal + 20, CUTS.reveal + 35], [0, 0.85]), tween(frame, [CUTS.cta - 10, CUTS.cta], [0.85, 0]));
   return (
     <AbsoluteFill style={{ alignItems: "center", pointerEvents: "none", opacity: o }}>
-      <div style={{ position: "absolute", top: 110 }}>
-        <Logo brand={brand} src={logo} height={54} />
+      <div style={{ position: "absolute", top: 90 }}>
+        <Logo brand={brand} src={logo} height={130} />
       </div>
     </AbsoluteFill>
   );

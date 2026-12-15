@@ -50,7 +50,7 @@ export const Process: React.FC<{ title: string; steps: AdCopy["steps"] }> = ({ t
                 fontWeight: 900,
                 color: C.text,
                 transform: `scale(${p})`,
-                boxShadow: `0 0 0 ${tween(f, [at, at + 20], [0, 30])}px ${C.pink}${f > at ? "00" : "55"}, 0 10px 40px ${C.violet}88`,
+                boxShadow: `0 0 0 ${tween(f, [at, at + 20], [0, 30])}px ${C.cyan}${f > at ? "00" : "55"}, 0 10px 40px ${C.blue}88`,
               }}
             >
               {i + 1}
