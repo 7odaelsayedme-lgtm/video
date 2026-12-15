@@ -11,7 +11,10 @@
     "music": "node scripts/generate-music.mjs && ffmpeg -v error -y -i public/audio/music.wav -b:a 192k public/audio/music.mp3 && rm public/audio/music.wav",
     "render:farm": "remotion render FarmSong out/farm-song.mp4",
     "still:farm": "remotion still FarmSong out/farm-thumbnail.png --frame=760",
-    "farm-music": "node scripts/generate-farm-song.mjs && ffmpeg -v error -y -i public/audio/farm-song.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 44100 -b:a 192k public/audio/farm-song.mp3 && rm public/audio/farm-song.wav"
+    "farm-music": "node scripts/generate-farm-song.mjs && ffmpeg -v error -y -i public/audio/farm-song.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 44100 -b:a 192k public/audio/farm-song.mp3 && rm public/audio/farm-song.wav",
+    "render:ad": "remotion render MotionAd out/motion-ad.mp4",
+    "still:ad": "remotion still MotionAd out/motion-ad-thumbnail.png --frame=660",
+    "ad-music": "node scripts/generate-ad-music.mjs && ffmpeg -v error -y -i public/audio/ad-music.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 44100 -b:a 192k public/audio/ad-music.mp3 && rm public/audio/ad-music.wav"
   },
   "dependencies": {
     "@remotion/cli": "4.0.536",

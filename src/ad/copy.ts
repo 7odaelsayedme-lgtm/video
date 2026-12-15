@@ -1,0 +1,34 @@
+// All on-screen text lives here; edit freely or override from Remotion Studio.
+export const adCopy = {
+  hook: ["فكرتك", "تستاهل", "تتشاف"],
+  problemTop: ["كل يوم", "آلاف الفيديوهات"],
+  problemBottom: ["والعادي منها", "بيعدّي"],
+  revealTop: "إحنا بنحرّكها",
+  revealTitle: ["موشن", "جرافيك"],
+  revealBadge: "يوقّف السكرول",
+  servicesTitle: "بنعملك",
+  services: [
+    { icon: "megaphone", title: "إعلانات سوشيال ميديا", caption: "تبيع من أول ثانية" },
+    { icon: "play", title: "فيديو شرح منتج", caption: "يوصّل فكرتك في دقيقة" },
+    { icon: "sparkle", title: "لوجو متحرك", caption: "هوية تفضل في الذاكرة" },
+    { icon: "phone", title: "ريلز وتيك توك", caption: "محتوى مقاس الموبايل" },
+  ] as { icon: IconName; title: string; caption: string }[],
+  processTitle: "من الفكرة للفيديو",
+  steps: [
+    { title: "الفكرة", caption: "بنفهم هدفك وجمهورك" },
+    { title: "السكريبت", caption: "رسالة واضحة ومختصرة" },
+    { title: "التصميم", caption: "ستايل على مقاس البراند" },
+    { title: "الأنيميشن", caption: "حركة تشد العين" },
+  ],
+  brand: "yeqai",
+  // Put the real logo in public/brand/ and set its path here, e.g. "brand/yeqai-logo.png".
+  // While it is null, a "yeqai" wordmark stands in for it.
+  logo: null as string | null,
+  ctaQuestion: "عندك فكرة؟",
+  ctaLine: "يلا نحرّكها",
+  ctaButton: "ابعتلنا دلوقتي",
+  handle: "@yeqai",
+};
+
+export type IconName = "megaphone" | "play" | "sparkle" | "phone";
+export type AdCopy = typeof adCopy;
