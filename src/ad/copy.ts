@@ -29,6 +29,8 @@ export const adCopy = {
   ctaLine: "يلا نحرّكها",
   ctaButton: "ابعتلنا دلوقتي",
   handle: "@yeqai",
+  // Shown under the button on the end card; null hides it.
+  website: null as string | null,
 };
 
 export type IconName = "megaphone" | "play" | "sparkle" | "phone";

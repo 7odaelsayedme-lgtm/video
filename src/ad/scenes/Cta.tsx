@@ -15,7 +15,8 @@ export const Cta: React.FC<{
   line: string;
   button: string;
   handle: string;
-}> = ({ reveal, question, line, button, handle }) => {
+  website: string | null;
+}> = ({ reveal, question, line, button, handle, website }) => {
   const f = useCurrentFrame();
   const pulse = f > 66 ? 1 + 0.04 * Math.exp(-((f - 66) % (BEAT * 2)) / 5) : 1;
   const shine = ((f - 70) % 45) / 45;
@@ -100,8 +101,11 @@ export const Cta: React.FC<{
           )}
         </div>
       </Pop>
-      <Pop at={80} style={{ position: "absolute", top: 1590, fontSize: 50, fontWeight: 700, color: C.text, direction: "ltr", letterSpacing: 2 }}>
-        {handle}
+      <Pop at={80} style={{ position: "absolute", top: 1585, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, direction: "ltr" }}>
+        {website && (
+          <div style={{ fontSize: 54, fontWeight: 800, color: C.cyan, letterSpacing: 1 }}>{website}</div>
+        )}
+        <div style={{ fontSize: website ? 40 : 50, fontWeight: 700, color: website ? C.muted : C.text, letterSpacing: 2 }}>{handle}</div>
       </Pop>
     </AbsoluteFill>
   );

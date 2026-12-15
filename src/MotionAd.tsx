@@ -43,7 +43,7 @@ export const MotionAd: React.FC<AdCopy> = (c) => {
         <Process title={c.processTitle} steps={c.steps} />
       </Sequence>
       <Sequence {...span(CUTS.cta, CUTS.end)} name="CTA">
-        <Cta reveal={c.logoReveal} question={c.ctaQuestion} line={c.ctaLine} button={c.ctaButton} handle={c.handle} />
+        <Cta reveal={c.logoReveal} question={c.ctaQuestion} line={c.ctaLine} button={c.ctaButton} handle={c.handle} website={c.website} />
       </Sequence>
       <Watermark brand={c.brand} logo={c.logo} />
       <Vignette />
