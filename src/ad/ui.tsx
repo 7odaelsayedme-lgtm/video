@@ -17,7 +17,7 @@ export const Pop: React.FC<{
     <div
       style={{
         opacity: tween(f, [0, 5], [0, 1]),
-        filter: `blur(${tween(f, [0, 9], [16, 0])}px)`,
+        filter: `blur(${tween(f, [0, 6], [8, 0])}px)`,
         transform: `translateY(${(1 - p) * rise}px) scale(${0.8 + 0.2 * p})`,
         ...style,
       }}
